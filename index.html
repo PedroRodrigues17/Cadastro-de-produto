@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cadastro de Produto</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+<div class="container">
+<form id="form">
+<header class="header">
+<form id="form">
+
+<div class="logo-area">
+<img src="logo.png" class="logo" alt="Logo da loja">
+</div>
+
+<header class="header">
+<h1>Cadastro de Smartphone</h1>
+<p class="subtitle">Preencha todos os campos para cadastrar o produto</p>
+</header>
+
+<div class="form-group">
+<label for="nome">Nome do produto</label>
+<input type="text" id="nome" name="nome" placeholder="Ex: iPhone 13 Pro" required>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="marca">Marca</label>
+<select id="marca" name="marca" required>
+<option value="">Selecione</option>
+<option value="Apple">Apple</option>
+<option value="Samsung">Samsung</option>
+<option value="Motorola">Motorola</option>
+<option value="Xiaomi">Xiaomi</option>
+<option value="Realme">Realme</option>
+</select>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="modelo">Modelo</label>
+<input type="text" id="modelo" name="modelo" placeholder="Ex: Pro Max" required>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="cor">Cor</label>
+<select id="cor" name="cor" required>
+<option value="">Selecione</option>
+<option value="Preto">Preto</option>
+<option value="Branco">Branco</option>
+<option value="Prata">Prata</option>
+<option value="Dourado">Dourado</option>
+<option value="Azul">Azul</option>
+</select>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="armazenamento">Armazenamento</label>
+<select id="armazenamento" name="armazenamento" required>
+<option value="">Selecione</option>
+<option value="64GB">64GB</option>
+<option value="128GB">128GB</option>
+<option value="256GB">256GB</option>
+<option value="512GB">512GB</option>
+<option value="1TB">1TB</option>
+</select>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="ram">Memória RAM</label>
+<select id="ram" name="ram" required>
+<option value="">Selecione</option>
+<option value="4GB">4GB</option>
+<option value="6GB">6GB</option>
+<option value="8GB">8GB</option>
+<option value="12GB">12GB</option>
+<option value="16GB">16GB</option>
+</select>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="imei">IMEI / Código do produto</label>
+<input type="text" id="imei" inputmode="numeric" placeholder="Digite o IMEI (mínimo 8 números)" required>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="preco">Preço</label>
+<input type="number" id="preco" name="preco" placeholder="Ex: 3500" min="0.01" step="0.01" required>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="quantidade">Quantidade em estoque</label>
+<input type="number" id="quantidade" name="quantidade" placeholder="Ex: 5" min="1" step="1" required>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="dataEntrada">Data de entrada</label>
+<input type="date" id="dataEntrada" name="dataEntrada" required>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="condicao">Condição</label>
+<select id="condicao" name="condicao" required>
+<option value="">Selecione</option>
+<option value="Novo">Novo</option>
+<option value="Seminovo">Seminovo</option>
+<option value="Vitrine">Vitrine</option>
+</select>
+<small></small>
+</div>
+
+<div class="form-group">
+<label for="descricao">Descrição do produto</label>
+<textarea id="descricao" name="descricao" placeholder="Descreva o smartphone (mín. 10 caracteres)" required></textarea>
+<small></small>
+</div>
+
+<button type="submit">Cadastrar Produto</button>
+<p id="sucesso" class="success-message" aria-live="polite"></p>
+</form>
+</div>
+
+
+</body>
+</html>
